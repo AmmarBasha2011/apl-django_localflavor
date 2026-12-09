@@ -1,20 +1,20 @@
 {
-  "name": "django_localflavor",
-  "package": "django-localflavor",
-  "version": "1.0.0",
-  "title": "مكتبة django_localflavor — مكتبة localflavor للغة APL للغة APL",
-  "description": "مكتبة localflavor للغة APL. كلمات عربية للغة APL تلف حزمة localflavor.",
-  "entry": "django_localflavor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-localflavor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_localflavor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_localflavor"
+ "name": "django_localflavor",
+ "package": "django-localflavor",
+ "version": "1.0.0",
+ "title": "مكتبة django_localflavor للغة APL",
+ "description": "مكتبة localflavor للغة APL. كلمات عربية للغة APL تلف حزمة localflavor.",
+ "entry": "django_localflavor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-localflavor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_localflavor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_localflavor"
 }
